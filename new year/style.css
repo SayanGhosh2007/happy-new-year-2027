@@ -1,0 +1,217 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #08001c,
+        #180044,
+        #350052,
+        #090020
+    );
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+    width: 90%;
+    max-width: 850px;
+    margin: auto;
+    padding: 55px 0;
+}
+
+.top-text {
+    color: #ffd700;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(40px, 8vw, 75px);
+    color: #fff;
+    text-shadow: 0 0 15px #ff00cc,
+                 0 0 35px #ff00cc;
+    animation: glow 2s infinite alternate;
+}
+
+.year {
+    font-size: clamp(55px, 10vw, 100px);
+    color: #ffd700;
+    text-shadow: 0 0 25px orange;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    font-size: 18px;
+    color: #ffc8fa;
+    margin-bottom: 40px;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px #ff00cc;
+    }
+    to {
+        text-shadow: 0 0 35px #ff00cc,
+                     0 0 55px #ff69b4;
+    }
+}
+
+.countdown-box {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.25);
+    padding: 25px 15px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    margin-bottom: 35px;
+}
+
+.countdown-box h3 {
+    color: #ffd700;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.time {
+    background: linear-gradient(135deg, #ff00cc, #6500ff);
+    width: 105px;
+    padding: 15px 5px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #a000ff;
+}
+
+.time span {
+    display: block;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.time small {
+    color: #ffe3ff;
+    font-size: 13px;
+}
+
+.message {
+    background: rgba(255,255,255,0.09);
+    border-radius: 20px;
+    padding: 30px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.message h2 {
+    color: #ffb6e6;
+    margin-bottom: 15px;
+}
+
+.message p {
+    color: #f5eaff;
+    margin-bottom: 15px;
+}
+
+.message h3 {
+    color: #ffd700;
+    margin-top: 15px;
+}
+
+button {
+    padding: 16px 25px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(90deg, #ff00cc, #ff8c00);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 20px #ff00cc;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 35px #ff00cc;
+}
+
+.surprise {
+    background: rgba(255,255,255,0.12);
+    border: 1px solid #ff69b4;
+    border-radius: 20px;
+    padding: 25px;
+    margin-top: 30px;
+    animation: appear 1s ease;
+}
+
+.surprise h2 {
+    color: #ffd700;
+    margin-bottom: 15px;
+}
+
+.surprise p {
+    line-height: 1.8;
+}
+
+.hidden {
+    display: none;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+footer {
+    margin-top: 45px;
+    color: #d8b8ff;
+    font-size: 14px;
+}
+
+#fireworks {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+@media(max-width: 500px) {
+    .container {
+        padding: 35px 0;
+    }
+
+    .time {
+        width: 75px;
+    }
+
+    .time span {
+        font-size: 27px;
+    }
+
+    .message {
+        padding: 20px;
+    }
+}
